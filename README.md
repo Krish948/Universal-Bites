@@ -155,4 +155,4 @@ Deploy the `dist/` folder to your static hosting provider.
 
 ## License
 
-Add your preferred license (for example MIT) before public release.
+This project is licensed under the Apache-2.0 License. See [LICENSE](LICENSE).
